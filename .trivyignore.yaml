@@ -1,0 +1,13 @@
+vulnerabilities:
+  - id: CVE-2026-41567
+    paths:
+      - go.mod
+    purls:
+      - pkg:golang/github.com/docker/docker@v28.5.2%2Bincompatible
+    statement: The affected Docker daemon code is not built or shipped by goose; this legacy module enters the Go dependency graph through test dependencies.
+  - id: CVE-2026-42306
+    paths:
+      - go.mod
+    purls:
+      - pkg:golang/github.com/docker/docker@v28.5.2%2Bincompatible
+    statement: The affected Docker daemon code is not built or shipped by goose; this legacy module enters the Go dependency graph through test dependencies.
